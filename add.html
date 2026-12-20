@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .demo{
+            color: white;
+            
+            background-color: red;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="heading">Welcome to JavaScript Class</h1>
+     <button onclick="addstyle()">Submit</button>
+     <script>
+        function addstyle(){
+             let element=document.getElementById("heading");
+     element.classList.add("demo");
+
+        }
+    
+     </script>
+</body>
+</html>

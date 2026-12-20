@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="username" placeholder="Enter your name">
+    <p id="result"></p>
+    
+   <button onclick="savadata()">sava data</button>
+    <button onclick="showdata()">show data</button>
+    <script>
+        function savadata(){
+        let  name=document.getElementById("username").value
+        localStorage.setItem("studentname",name)
+        alert("name saved")}
+        function showdata(){
+            let name=localStorage.getItem("studentname")
+            document.getElementById("result").textContent="saved name"+(name || "no name saved")
+        }
+    </script>
+
+</body>
+</html>
